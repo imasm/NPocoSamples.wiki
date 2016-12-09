@@ -7,3 +7,12 @@ For more information about NPoco visit the [NPoco](https://github.com/schotime/N
 
 This project uses Northwind Database. You can download from [Northwind Database in CodePlex](https://northwinddatabase.codeplex.com/) 
 and restore in your local SQL Server.
+
+
+## Contents
+
+* Attribute mapping 
+  * [Database constructors](database-constructors)  
+  * [Decorated models](decorated-models)
+  * [Simple queries](simple-queries)
+  * [Queries with relations](queries-with-relations)
